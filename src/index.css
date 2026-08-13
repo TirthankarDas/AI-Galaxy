@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-base: var(--bg-base);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-bg-hover: var(--bg-hover);
+  --color-bg-input: var(--bg-input);
+  
+  --color-border: var(--border);
+  --color-border-focus: var(--border-focus);
+  
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  
+  --color-accent: var(--accent);
+  --color-accent-alt: var(--accent-alt);
+  
+  --color-danger: var(--danger);
+  --color-success: var(--success);
+  
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+:root {
+  --bg-base:       #0a0a00;
+  --bg-surface:    #14140a;
+  --bg-elevated:   #1f1f0f;
+  --bg-hover:      #2a2a1a;
+  --bg-input:      #181810;
+  --border:        rgba(255, 215, 0, 0.15);
+  --border-focus:  rgba(245, 158, 11, 0.6);
+  --text-primary:  #fffbeb;
+  --text-secondary:#b3a88a;
+  --text-muted:    #706850;
+  --accent:        #F59E0B;
+  --accent-alt:    #D97706;
+  --danger:        #ef4444;
+  --success:       #22c55e;
+  --user-bubble-from: #451a03;
+  --user-bubble-to: #78350f;
+  --user-bubble-text: #fffbeb;
+}
+
+[data-theme="light"] {
+  --bg-base:       #fffbeb;
+  --bg-surface:    #ffffff;
+  --bg-elevated:   #fef3c7;
+  --bg-hover:      #fde68a;
+  --bg-input:      #ffffff;
+  --border:        rgba(180, 83, 9, 0.15);
+  --border-focus:  rgba(217, 119, 6, 0.5);
+  --text-primary:  #451a03;
+  --text-secondary:#78350f;
+  --text-muted:    #92400e;
+  --accent:        #d97706;
+  --accent-alt:    #b45309;
+  --danger:        #dc2626;
+  --success:       #15803d;
+  --user-bubble-from: #fef3c7;
+  --user-bubble-to: #fde68a;
+  --user-bubble-text: #451a03;
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+.markdown-body h1, .markdown-body h2, .markdown-body h3 {
+  font-family: var(--font-display);
+  font-weight: bold;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+.markdown-body p {
+  margin-bottom: 0.75rem;
+}
+.markdown-body pre {
+  background: var(--bg-elevated);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin: 1rem 0;
+  border: 1px solid var(--border);
+}
+.markdown-body code {
+  font-family: monospace;
+}
+.markdown-body ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+}

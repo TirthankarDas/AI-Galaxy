@@ -1,0 +1,6 @@
+{
+  "name": "Galaxy AI Chat",
+  "description": "Enterprise-grade secure AI Chatbot powered by Gemini.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
